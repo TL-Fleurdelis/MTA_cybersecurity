@@ -180,8 +180,9 @@ Nhận xét cho báo cáo:
 - **Phân tán giữa robot** (`figures/arch.png`): TPR 100% với cả 8 tấn công, chậm hơn tập trung
   dưới 1 s, FPR 1.1% so với 0.8% (10 robot). Mỗi robot chỉ thấy láng giềng nên có ít cặp đối
   chiếu hơn.
-- **Chi phí xác thực** (`results/auth.csv`, CPython trên máy chạy thử): HMAC ký 2.4 µs, kiểm tra
-  1.6 µs, thẻ 32 B. Ed25519 ký 44 µs, kiểm tra 94 µs, thẻ 64 B. Cả hai đều rất nhỏ so với chu kỳ
+- **Chi phí xác thực** (`results/auth.csv`, CPython trên máy chạy thử): HMAC ký 1.41 µs, kiểm tra
+  1.53 µs, thẻ 32 B. Ed25519 ký 26.9 µs, kiểm tra 83.7 µs, thẻ 64 B. Thời gian đo phụ thuộc máy,
+  chạy lại `python3 experiments.py auth` sẽ ra số hơi khác. Cả hai đều rất nhỏ so với chu kỳ
   1 s; Ed25519 đổi chi phí lấy tính chống chối bỏ.
 - 5 robot là điểm yếu: ít láng giềng trong tầm 50 m nên biểu quyết dễ sai. 2–3 robot bị tấn công
   cùng lúc trong nhóm 5 làm FPR lên 62–100% (robot tốt bị đa số kẻ xấu "tố cáo"), đúng giới hạn lý
