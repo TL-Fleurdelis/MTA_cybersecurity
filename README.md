@@ -24,7 +24,7 @@ sudo apt install python3-numpy python3-matplotlib python3-pil python3-cryptograp
 `rm -rf ~/.cache/matplotlib`.
 
 **Cách 2 – mọi hệ điều hành, cài bằng pip trong môi trường ảo (venv):**
-
+**Lưu ý: de16 là tên folder chứa nội dung bài tập, tên folder có thể khác**
 ```bash
 cd de16
 python3 -m venv .venv                     # Ubuntu có thể cần: sudo apt install python3-venv
