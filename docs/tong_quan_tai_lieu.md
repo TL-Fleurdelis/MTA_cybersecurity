@@ -24,12 +24,12 @@ chéo, là trọng tâm của các nghiên cứu về *misbehavior detection* [1
 
 ## 2. Xác thực thông điệp (lớp 1)
 
-- **HMAC** [1] dùng khóa đối xứng, rất nhanh (khoảng 2 µs mỗi gói trong `results/auth.csv`).
+- **HMAC** [1] dùng khóa đối xứng, rất nhanh (ký 1.41 µs, kiểm tra 1.53 µs mỗi gói theo `results/auth.csv`).
   MAVLink 2, giao thức phổ biến của UAV/robot (PX4, ArduPilot), dùng chính cơ chế này: chữ ký
   SHA-256 rút gọn 48 bit, kèm timestamp 48 bit chống phát lại [12]. Hạn chế là bên kiểm tra
   giữ cùng khóa nên có thể giả mạo bản tin, và không có tính chống chối bỏ.
 - **Chữ ký số Ed25519** [2], [3]: robot giữ khóa bí mật, bên nhận chỉ cần khóa công khai. Chi
-  phí cao hơn (khoảng 44 µs ký, 94 µs kiểm tra) nhưng chống chối bỏ được, và đây là điều kiện
+  phí cao hơn (ký 26.9 µs, kiểm tra 83.7 µs theo `results/auth.csv`) nhưng chống chối bỏ được, và đây là điều kiện
   bắt buộc khi kiểm tra phân tán: nếu dùng HMAC, mọi robot phải biết khóa của mọi robot khác.
   Giao thông hợp tác dùng chữ ký ECDSA theo IEEE 1609.2 [22]. ROS 2 dùng DDS-Security với
   chứng chỉ X.509 qua bộ công cụ SROS2 [11].
