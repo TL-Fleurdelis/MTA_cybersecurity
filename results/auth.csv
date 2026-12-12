@@ -1,0 +1,3 @@
+scheme,sign_us,verify_us,tag_bytes,payload_bytes,non_repudiation
+hmac,1.4062,1.5266,32,72,False
+ed25519,26.9304,83.6591,64,72,True

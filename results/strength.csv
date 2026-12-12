@@ -1,0 +1,9 @@
+attack,magnitude,tpr,fpr,delay
+spoof_sudden,5,1.0,0.0056,14.5
+spoof_sudden,10,1.0,0.0056,6.0
+spoof_sudden,20,1.0,0.0167,2.0
+spoof_sudden,40,1.0,0.0167,2.0
+spoof_drift,0.1,1.0,0.0056,46.1
+spoof_drift,0.2,1.0,0.0167,28.4
+spoof_drift,0.5,1.0,0.0167,16.85
+spoof_drift,1.0,1.0,0.0167,12.1

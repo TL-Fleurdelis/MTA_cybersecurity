@@ -1,0 +1,10 @@
+attack,n_robots,tpr,fpr,delay
+spoof_sudden,5,1.0,0.0625,1.9
+spoof_sudden,10,1.0,0.0167,2.0
+spoof_sudden,20,1.0,0.0,1.9
+spoof_drift,5,1.0,0.0625,18.35
+spoof_drift,10,1.0,0.0167,16.85
+spoof_drift,20,1.0,0.0,16.15
+compromised,5,1.0,0.0625,15.15
+compromised,10,1.0,0.0167,14.2
+compromised,20,1.0,0.0,13.85

@@ -1,0 +1,33 @@
+attack,layers,tpr,fpr,delay
+tamper,L1,1.0,0.0,2.0
+tamper,L1+L2 định vị,1.0,0.0,2.0
+tamper,L1+L2 định vị+trạng thái,1.0,0.0,2.0
+tamper,L1+L2+L3,1.0,0.0056,2.0
+replay,L1,1.0,0.0,2.0
+replay,L1+L2 định vị,1.0,0.0,2.0
+replay,L1+L2 định vị+trạng thái,1.0,0.0,2.0
+replay,L1+L2+L3,1.0,0.0056,2.0
+spoof_sudden,L1,0.0,0.0,nan
+spoof_sudden,L1+L2 định vị,1.0,0.0,2.0
+spoof_sudden,L1+L2 định vị+trạng thái,1.0,0.0,2.0
+spoof_sudden,L1+L2+L3,1.0,0.0167,2.0
+spoof_drift,L1,0.0,0.0,nan
+spoof_drift,L1+L2 định vị,0.0,0.0,nan
+spoof_drift,L1+L2 định vị+trạng thái,0.95,0.0,41.5263
+spoof_drift,L1+L2+L3,1.0,0.0167,16.85
+compromised,L1,0.0,0.0,nan
+compromised,L1+L2 định vị,0.0,0.0,nan
+compromised,L1+L2 định vị+trạng thái,1.0,0.0,21.1
+compromised,L1+L2+L3,1.0,0.0167,14.2
+state_battery,L1,0.0,0.0,nan
+state_battery,L1+L2 định vị,0.0,0.0,nan
+state_battery,L1+L2 định vị+trạng thái,1.0,0.0,4.9
+state_battery,L1+L2+L3,1.0,0.0056,4.9
+state_mode,L1,0.0,0.0,nan
+state_mode,L1+L2 định vị,0.2,0.0,34.75
+state_mode,L1+L2 định vị+trạng thái,1.0,0.0,10.6
+state_mode,L1+L2+L3,1.0,0.0056,10.6
+state_task,L1,0.0,0.0,nan
+state_task,L1+L2 định vị,0.0,0.0,nan
+state_task,L1+L2 định vị+trạng thái,1.0,0.0,2.0
+state_task,L1+L2+L3,1.0,0.0056,2.0

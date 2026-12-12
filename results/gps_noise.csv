@@ -1,0 +1,9 @@
+attack,gps_sigma,tpr,fpr,delay
+spoof_sudden,1.0,1.0,0.0111,2.0
+spoof_sudden,2.0,1.0,0.0167,2.0
+spoof_sudden,3.0,1.0,0.0278,2.0
+spoof_sudden,5.0,1.0,0.0333,3.1
+spoof_drift,1.0,1.0,0.0111,11.65
+spoof_drift,2.0,1.0,0.0167,16.85
+spoof_drift,3.0,1.0,0.0278,20.55
+spoof_drift,5.0,1.0,0.0278,26.75
